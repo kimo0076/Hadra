@@ -1,0 +1,4624 @@
+{
+  "modules": [
+    {
+      "name": "Hadre",
+      "type": "kotlin-jvm",
+      "contentRoots": [
+        {
+          "path": "/storage/emulated/0/AndroidCSProjects/hadre",
+          "excludedPatterns": [
+            "build/**",
+            ".gradle/**"
+          ],
+          "excludedUrls": [],
+          "sourceRoots": []
+        }
+      ],
+      "dependencies": [
+        {
+          "type": "library",
+          "name": "android-36",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-tasks-18.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-ui-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-runtime-compose-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-dagger-lint-aar-2.52:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-preprocess-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-measurement-connector-19.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-icons-extended-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-savedstate-1.2.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:hilt-core:2.52",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:sqlite-framework-2.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-installations-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.hilt:hilt-common:1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:coordinatorlayout-1.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.protobuf:protobuf-javalite:3.25.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-core-splashscreen-1.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-compose-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-fbcore-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-compose-base-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-viewpager2-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-recaptcha-18.5.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-common-21.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-messaging-ktx-24.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-transport-backend-cct-3.1.9:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-runtime-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-ktx:1.4.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-runtime-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-activity-compose-1.9.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.facebook.infer.annotation:infer-annotation:0.18.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-ui-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-auth-23.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-encoders-proto:16.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-core-okio-jvm:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-datastore-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okio:okio-jvm:3.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-base-18.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-exoplayer-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-annotation-experimental-1.4.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-service-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:viewpager-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:core-1.15.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-jvm:2.8.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:sqlite-2.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-nativeimagefilters-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-core-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-iid-interop-17.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:localbroadcastmanager-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-runtime-ktx-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-unit-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-android-2.52:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-integrity-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-runtime-saveable-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-exoplayer-hls-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-compose-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:legacy-support-core-utils-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-activity-1.9.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-activity-ktx-1.9.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:browser-1.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-credentials-1.2.0-rc01:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-firestore-ktx-25.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:versionedparcelable-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-decoder-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-process-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-tooling-preview-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:guava:32.1.3-android",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-transport-api-3.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-room-ktx-2.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material3-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-download-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-util-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-tooling-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:media-1.6.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-storage-ktx-21.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-foundation-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-runtime-ktx-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-runtime-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-ktx-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-graphics-path-1.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:asynclayoutinflater-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-animation-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:vectordrawable-1.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib:2.0.21",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:recyclerview-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-appcheck-interop-17.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-accompanist-permissions-0.36.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-accompanist-systemuicontroller-0.36.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-base-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-graphics-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:material-1.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:dagger:2.52",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "jakarta.inject:jakarta.inject-api:2.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-core-common-2.0.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-components-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-profileinstaller-1.3.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:cardview-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-foundation-layout-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:room-runtime-2.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.code.findbugs:jsr305:3.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.cloudinary:cloudinary-core:1.38.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-navigation-compose-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-memory-type-ashmem-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-auth-ktx-23.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.concurrent:concurrent-futures:1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-tooling-data-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.arch.core:core-common:2.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:appcompat-1.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-jvm:1.4.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:work-runtime-ktx-2.10.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.concurrent:concurrent-futures-ktx:1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-common-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okhttp3:okhttp:4.12.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:customview-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:vectordrawable-animated-1.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-video-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-extractor-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-accompanist-drawablepainter-0.32.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-core-ktx-1.15.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains:annotations:23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.facebook.soloader:annotation:0.10.5",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-common-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:fragment-1.5.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:slidingpanelayout-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-soloader-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-messaging-24.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-appcompat-resources-1.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-livedata-core-ktx-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-proto:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:documentfile-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-annotations:16.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "javax.inject:javax.inject:1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-common-ktx-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-datatransport-18.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.room:room-common:2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-fresco-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-java8:2.8.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-startup-runtime-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.constraintlayout:constraintlayout-solver:2.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:lifecycle-livedata-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:swiperefreshlayout-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:core-runtime-2.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:work-runtime-2.10.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-encoders:17.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:exifinterface-1.3.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.annotation:annotation-jvm:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.resourceinspection:resourceinspection-annotation:1.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-text-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-savedstate-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-imagepipeline-base-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-appcheck-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-work-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-auth-interop-20.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-datastore-core-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-test-manifest-1.7.6:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:dynamicanimation-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-drawee-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-tracing-ktx-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:print-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-transport-runtime-3.1.9:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-animation-core-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-litr-1.4.16:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-geometry-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-ripple-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.checkerframework:checker-qual:3.37.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:loader-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-soloader-0.10.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-annotations-jvm:1.3.72",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-navigation-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-icons-core-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.parse.bolts:bolts-tasks:1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-navigation-compose-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-container-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:lifecycle-livedata-core-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:transition-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-exoplayer-dash-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:interpolator-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-datasource-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-imagepipeline-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:failureaccess:1.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-firestore-25.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-customview-poolingcontainer-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-imagepipeline-native-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-database-collection-18.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-datastore-preferences-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-protolite-well-known-types-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-emoji2-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "jetified-emoji2-1.3.0:jars:libs:repackaged",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-installations-interop-17.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-nativeimagetranscoder-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:drawerlayout-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-storage-21.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-savedstate-ktx-1.2.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-memory-type-java-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-common-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-emoji2-views-helper-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-auth-api-phone-18.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:cursoradapter-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-autofill-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.errorprone:error_prone_annotations:2.26.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-credentials-play-services-auth-1.2.0-rc01:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.facebook.soloader:nativeloader:0.10.5",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-tracing-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-common-ktx-21.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-core-jvm:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-encoders-json-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-external-protobuf:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-memory-type-native-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:constraintlayout-2.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-middleware-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-database-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-basement-18.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:legacy-support-v4-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:legacy-support-core-ui-1.0.0:jars:classes",
+          "scope": "compile"
+        }
+      ]
+    },
+    {
+      "name": "app",
+      "type": "kotlin-android",
+      "contentRoots": [
+        {
+          "path": "/storage/emulated/0/AndroidCSProjects/hadre/app",
+          "excludedPatterns": [
+            "build/**",
+            ".gradle/**"
+          ],
+          "excludedUrls": [],
+          "sourceRoots": [
+            {
+              "path": "/storage/emulated/0/AndroidCSProjects/hadre/app/src/main/kotlin",
+              "type": "kotlin-source"
+            }
+          ]
+        }
+      ],
+      "dependencies": [
+        {
+          "type": "library",
+          "name": "android-36",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-tasks-18.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-ui-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-runtime-compose-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-dagger-lint-aar-2.52:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-preprocess-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-measurement-connector-19.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-icons-extended-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-savedstate-1.2.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:hilt-core:2.52",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:sqlite-framework-2.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-installations-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.hilt:hilt-common:1.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:coordinatorlayout-1.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.protobuf:protobuf-javalite:3.25.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-core-splashscreen-1.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-compose-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-fbcore-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-compose-base-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-viewpager2-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-recaptcha-18.5.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-common-21.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-messaging-ktx-24.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-transport-backend-cct-3.1.9:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-runtime-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-ktx:1.4.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-runtime-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-activity-compose-1.9.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.facebook.infer.annotation:infer-annotation:0.18.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-ui-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-auth-23.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-encoders-proto:16.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-core-okio-jvm:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-datastore-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okio:okio-jvm:3.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-base-18.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-exoplayer-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-annotation-experimental-1.4.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-service-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:viewpager-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:core-1.15.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-jvm:2.8.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:sqlite-2.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-nativeimagefilters-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-core-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-iid-interop-17.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:localbroadcastmanager-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-runtime-ktx-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-unit-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-android-2.52:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-integrity-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-runtime-saveable-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-exoplayer-hls-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-compose-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:legacy-support-core-utils-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-activity-1.9.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-activity-ktx-1.9.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:browser-1.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-credentials-1.2.0-rc01:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-firestore-ktx-25.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:versionedparcelable-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-decoder-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-process-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-tooling-preview-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:guava:32.1.3-android",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-transport-api-3.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-room-ktx-2.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material3-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-cloudinary-android-download-3.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-util-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-tooling-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:media-1.6.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-storage-ktx-21.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-foundation-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-runtime-ktx-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-runtime-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-ktx-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-graphics-path-1.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:asynclayoutinflater-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-animation-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:vectordrawable-1.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib:2.0.21",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:recyclerview-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-appcheck-interop-17.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-accompanist-permissions-0.36.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-accompanist-systemuicontroller-0.36.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-base-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-graphics-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:material-1.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.dagger:dagger:2.52",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "jakarta.inject:jakarta.inject-api:2.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-core-common-2.0.3:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-components-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-profileinstaller-1.3.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:cardview-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-foundation-layout-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:room-runtime-2.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.code.findbugs:jsr305:3.0.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.cloudinary:cloudinary-core:1.38.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-navigation-compose-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-memory-type-ashmem-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-auth-ktx-23.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.concurrent:concurrent-futures:1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-tooling-data-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.arch.core:core-common:2.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:appcompat-1.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.collection:collection-jvm:1.4.4",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:work-runtime-ktx-2.10.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.concurrent:concurrent-futures-ktx:1.1.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-common-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.squareup.okhttp3:okhttp:4.12.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:customview-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:vectordrawable-animated-1.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-coil-video-2.7.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-extractor-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-accompanist-drawablepainter-0.32.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-core-ktx-1.15.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains:annotations:23.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.facebook.soloader:annotation:0.10.5",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-common-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:fragment-1.5.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:slidingpanelayout-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-soloader-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-messaging-24.1.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-appcompat-resources-1.6.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-livedata-core-ktx-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-proto:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:documentfile-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-annotations:16.2.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "javax.inject:javax.inject:1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:navigation-common-ktx-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-datatransport-18.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.room:room-common:2.6.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-fresco-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.lifecycle:lifecycle-common-java8:2.8.7",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-startup-runtime-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.constraintlayout:constraintlayout-solver:2.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:lifecycle-livedata-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:swiperefreshlayout-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:core-runtime-2.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:work-runtime-2.10.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.firebase:firebase-encoders:17.0.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:exifinterface-1.3.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.annotation:annotation-jvm:1.8.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.resourceinspection:resourceinspection-annotation:1.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-text-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-lifecycle-viewmodel-savedstate-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-imagepipeline-base-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-appcheck-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-work-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-auth-interop-20.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-datastore-core-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-test-manifest-1.7.6:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:dynamicanimation-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-drawee-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-tracing-ktx-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:print-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-transport-runtime-3.1.9:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-animation-core-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-litr-1.4.16:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-ui-geometry-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-ripple-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.checkerframework:checker-qual:3.37.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:loader-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-soloader-0.10.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-annotations-jvm:1.3.72",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-hilt-navigation-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-material-icons-core-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.parse.bolts:bolts-tasks:1.4.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-navigation-compose-2.8.5:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-container-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:lifecycle-livedata-core-2.8.7:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:transition-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-exoplayer-dash-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:interpolator-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-datasource-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-imagepipeline-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.guava:failureaccess:1.0.1",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-firestore-25.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-customview-poolingcontainer-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-imagepipeline-native-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-database-collection-18.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-datastore-preferences-release:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-protolite-well-known-types-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-emoji2-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "jetified-emoji2-1.3.0:jars:libs:repackaged",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-installations-interop-17.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-nativeimagetranscoder-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:drawerlayout-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-storage-21.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-savedstate-ktx-1.2.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-memory-type-java-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-common-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-emoji2-views-helper-1.3.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-auth-api-phone-18.0.2:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:cursoradapter-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-autofill-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.google.errorprone:error_prone_annotations:2.26.0",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-credentials-play-services-auth-1.2.0-rc01:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "com.facebook.soloader:nativeloader:0.10.5",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-tracing-1.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-common-ktx-21.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-core-jvm:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-firebase-encoders-json-18.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "androidx.datastore:datastore-preferences-external-protobuf:1.1.2",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-memory-type-native-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:constraintlayout-2.0.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-middleware-3.2.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-media3-database-1.1.1:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:jetified-play-services-basement-18.4.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:legacy-support-v4-1.0.0:jars:classes",
+          "scope": "compile"
+        },
+        {
+          "type": "library",
+          "name": "transformed:legacy-support-core-ui-1.0.0:jars:classes",
+          "scope": "compile"
+        }
+      ]
+    }
+  ],
+  "libraries": [
+    {
+      "name": "android-36",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/Android/Sdk/platforms/android-36/android.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-play-services-tasks-18.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b53051b78d800d07e705fd1d837ca242/transformed/jetified-play-services-tasks-18.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-ui-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/12c6c4eb6cfd67f996c7aee74f6ed8e6/transformed/jetified-media3-ui-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-runtime-compose-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/63052c5131395dda8db0c2a2d0a23726/transformed/jetified-lifecycle-runtime-compose-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-dagger-lint-aar-2.52:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/6cd600b96cdbee3ce0ae4704396b6e28/transformed/jetified-dagger-lint-aar-2.52/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-cloudinary-android-preprocess-3.0.2:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/75e2091e5623ef04c318edee694d1bf4/transformed/jetified-cloudinary-android-preprocess-3.0.2/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/5c275104a11fab7ac8cbabbf145eb93b/transformed/jetified-ui-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-measurement-connector-19.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ea8a8402109cfe0fa1fbc0c6695de520/transformed/jetified-firebase-measurement-connector-19.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-material-icons-extended-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/7cf66618a603132f34f68b2e3bff9325/transformed/jetified-material-icons-extended-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-savedstate-1.2.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b7069e5d2a856e350c91cb4104796279/transformed/jetified-savedstate-1.2.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.dagger:hilt-core:2.52",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.dagger/hilt-core/2.52/d8e3f33770f8b5d9e2e29a303278c3e41faa9980/hilt-core-2.52.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:sqlite-framework-2.4.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/c0f7177dbf0f541fd8389e31e5b8acf4/transformed/sqlite-framework-2.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-material-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1ae67f2dc34b089407bafb74e59530e9/transformed/jetified-material-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-installations-18.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1dee05c92ff3b3205d73e452dfb9e356/transformed/jetified-firebase-installations-18.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.hilt:hilt-common:1.2.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.hilt/hilt-common/1.2.0/9ca9c006cfce81d1435a0735fdab4b9e1166faa1/hilt-common-1.2.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:coordinatorlayout-1.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/0ed148d36a4848b63d828c0960bfacdc/transformed/coordinatorlayout-1.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.protobuf:protobuf-javalite:3.25.1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.protobuf/protobuf-javalite/3.25.1/3dee29d9cbdb25f9363847054ed68d34b9f9c8b0/protobuf-javalite-3.25.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-core-splashscreen-1.0.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/eac44b8a61f3f30cf493b84612b360c1/transformed/jetified-core-splashscreen-1.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-viewmodel-compose-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/01e6dd020bc03c0e880fb2dc8876a5c2/transformed/jetified-lifecycle-viewmodel-compose-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-fbcore-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/9d32683c06b5aaf31e93f8adaf45bb4c/transformed/jetified-fbcore-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-coil-compose-base-2.7.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1fc492645c7bf8adc9c6c92823abdb96/transformed/jetified-coil-compose-base-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-viewpager2-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/03f79ed114d7b5ab0cb5f2c100b0ff4b/transformed/jetified-viewpager2-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-recaptcha-18.5.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8d0d19cbe1c73798d2e16b32680a50d0/transformed/jetified-recaptcha-18.5.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-cloudinary-android-3.0.2:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/950a8f1cd75a6475a4e202d4fbac8c18/transformed/jetified-cloudinary-android-3.0.2/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk7/1.9.0/f320478990d05e0cfaadd74f9619fd6027adbf37/kotlin-stdlib-jdk7-1.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-common-21.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/0464b2b112a01b034f90480ac825c058/transformed/jetified-firebase-common-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-messaging-ktx-24.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/5d1198b495b26e743bb1e9c069355bcd/transformed/jetified-firebase-messaging-ktx-24.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-transport-backend-cct-3.1.9:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b69a485b33baf859bf348fefcdce83bd/transformed/jetified-transport-backend-cct-3.1.9/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-runtime-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/c237dc1c1e07c4df3cd82a2959a9b610/transformed/jetified-runtime-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.collection:collection-ktx:1.4.4",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-ktx/1.4.4/2ad14aed781c4a73ed4dbb421966d408a0a06686/collection-ktx-1.4.4.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-runtime-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/170f45f91bf3cdd341861ae1612416a8/transformed/jetified-lifecycle-runtime-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-activity-compose-1.9.3:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b992d71620a5d45da26b231ca966e159/transformed/jetified-activity-compose-1.9.3/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.facebook.infer.annotation:infer-annotation:0.18.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.facebook.infer.annotation/infer-annotation/0.18.0/27539793fe93ed7d92b6376281c16cda8278ab2f/infer-annotation-0.18.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-cloudinary-android-ui-3.0.2:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1979388ca55bfc65c66d5858fdb0f9c4/transformed/jetified-cloudinary-android-ui-3.0.2/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-auth-23.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/5c425e856128b822ac5856f94886e73b/transformed/jetified-firebase-auth-23.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.firebase:firebase-encoders-proto:16.0.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.firebase/firebase-encoders-proto/16.0.0/a42d5fd83b96ae7b73a8617d29c94703e18c9992/firebase-encoders-proto-16.0.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.datastore:datastore-core-okio-jvm:1.1.2",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.datastore/datastore-core-okio-jvm/1.1.2/cba5887aaa9316d650b3ebc667243ed3a05f4407/datastore-core-okio-jvm-1.1.2.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-datastore-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/c05529439d9fff4baf363448878d8d0e/transformed/jetified-datastore-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.squareup.okio:okio-jvm:3.9.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.squareup.okio/okio-jvm/3.9.0/eaa4f7858a1e80908b1a2e861e662edd7c6cbbb5/okio-jvm-3.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-play-services-base-18.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/6a07a320682a91be21a1bb5799150cd1/transformed/jetified-play-services-base-18.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-exoplayer-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8ef5562b7aa53061ae65434febd73b8e/transformed/jetified-media3-exoplayer-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-annotation-experimental-1.4.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/a7661a8390d9c606bf4fe24fbe86a8bd/transformed/jetified-annotation-experimental-1.4.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-service-2.8.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/dca94d144f61bb17dd5643f908a36d1a/transformed/jetified-lifecycle-service-2.8.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:viewpager-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1b616bb92a92cb9a6cd8d001903a06e3/transformed/viewpager-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:core-1.15.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/758a74310b209386d7a619c1f42a62be/transformed/core-1.15.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-common-jvm:2.8.7",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-jvm/2.8.7/7174a594afb73a9ad9ac9074ce78b94af3cc52a7/lifecycle-common-jvm-2.8.7.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:sqlite-2.4.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/94ff18b1071c82d4707df0acb2cb629e/transformed/sqlite-2.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-nativeimagefilters-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/84a92a6f6dc68d3b52b2db49d139cb22/transformed/jetified-nativeimagefilters-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-cloudinary-android-core-3.0.2:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/fa2e22de3fa146d4c6078c3242a231dd/transformed/jetified-cloudinary-android-core-3.0.2/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-iid-interop-17.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/24601d955089a1a98a3f4961c2c895a5/transformed/jetified-firebase-iid-interop-17.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:localbroadcastmanager-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/f3469aabb0d253b1fe1c59a75d061af1/transformed/localbroadcastmanager-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-runtime-ktx-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/2e1c2fddae9ebf713effa90b55c48dff/transformed/jetified-lifecycle-runtime-ktx-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-coil-2.7.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/a5f68e951263cb732d5856327610a2ad/transformed/jetified-coil-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-unit-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/57cf6d33b401e8a3a895cbde4352cd7c/transformed/jetified-ui-unit-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-hilt-android-2.52:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/e6334ee829b86e624f596fc00a10cb67/transformed/jetified-hilt-android-2.52/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-integrity-1.3.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/cb1c0207b976e810d1406c1099ef9c28/transformed/jetified-integrity-1.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-runtime-saveable-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d6955ccad9f8985fb56b618adec2bcd4/transformed/jetified-runtime-saveable-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-exoplayer-hls-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/edcb12b4aa3573a0466ca933a1374590/transformed/jetified-media3-exoplayer-hls-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-coil-compose-2.7.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/9335e6748adef4e34feda36670ebb361/transformed/jetified-coil-compose-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:legacy-support-core-utils-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d517b637f565c686b2109d6ec522fbec/transformed/legacy-support-core-utils-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-activity-1.9.3:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/aa0a56f57bcdddb37912021e602a310f/transformed/jetified-activity-1.9.3/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-activity-ktx-1.9.3:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/39bea8a0dc0b440b44ff33ad49805692/transformed/jetified-activity-ktx-1.9.3/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:browser-1.4.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/7f0820bb632fc81d8adebb463bdb38fb/transformed/browser-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-credentials-1.2.0-rc01:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/110b919822700a3c48e65f1ecd010969/transformed/jetified-credentials-1.2.0-rc01/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-firestore-ktx-25.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/973b51359055ece594a07d2c5e1cc1d9/transformed/jetified-firebase-firestore-ktx-25.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-android-extensions-runtime/1.9.22/ee3bc0c3b55cb516ac92d6a093e1b939166b86a2/kotlin-android-extensions-runtime-1.9.22.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:versionedparcelable-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/a5567f0fcaf3db2d20c4e3d34e76542f/transformed/versionedparcelable-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-decoder-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/005d3f385ee0daccdc3ff0f587b73248/transformed/jetified-media3-decoder-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-process-2.8.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/83cc44b359738127387a6ddd553aeb65/transformed/jetified-lifecycle-process-2.8.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-tooling-preview-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ae5a71471768a2317ec8140f7e72495d/transformed/jetified-ui-tooling-preview-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.guava:guava:32.1.3-android",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/32.1.3-android/ea090dd85ca2fa12d42d054369df888665230dd7/guava-32.1.3-android.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-transport-api-3.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/619152497bb5d3e0eba1411c2df895b0/transformed/jetified-transport-api-3.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-room-ktx-2.6.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/dbd0237ce366bcfce17261a3d0e81863/transformed/jetified-room-ktx-2.6.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-material3-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/0d76561a02bb78e029736145ff553a8c/transformed/jetified-material3-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-cloudinary-android-download-3.0.2:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/eea4ca9dd7950242286747cc9f846f7e/transformed/jetified-cloudinary-android-download-3.0.2/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-util-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/adc7741e860c3a2d9f47b6137d8098a5/transformed/jetified-ui-util-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-tooling-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ad51065a7cf64d3fa1ff9690b41d42bc/transformed/jetified-ui-tooling-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:media-1.6.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/260346f1f1c61c4638a063cffb2ec801/transformed/media-1.6.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-storage-ktx-21.0.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/83cccfdea291eee8738880f2311a8ff2/transformed/jetified-firebase-storage-ktx-21.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-foundation-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/99e210a8fd5b337370dbb91c3ea98701/transformed/jetified-foundation-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:navigation-runtime-ktx-2.8.5:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/75e9b931c6d73d259c22f2123d4326af/transformed/navigation-runtime-ktx-2.8.5/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:navigation-runtime-2.8.5:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/351aba2a6863c5d22077ab6b7f32d93e/transformed/navigation-runtime-2.8.5/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-viewmodel-ktx-2.8.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/5436d2cb0a14666b656e462b7edb7b6b/transformed/jetified-lifecycle-viewmodel-ktx-2.8.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-graphics-path-1.0.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b095ebb6e3f6cba0177ec466b9373a7b/transformed/jetified-graphics-path-1.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:asynclayoutinflater-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8e5fdf4b8a3efeee59e5cef719a8f96e/transformed/asynclayoutinflater-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-animation-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/0f305e9acb20a01a9d4011712d596a6a/transformed/jetified-animation-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.9.0/6cf3b8df5a2ce8c6b0dffe55657a827c405ee2fe/kotlinx-coroutines-android-1.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:vectordrawable-1.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ab6ed311b3101c1a6f76a1b44042850d/transformed/vectordrawable-1.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-stdlib:2.0.21",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.0.21/618b539767b4899b4660a83006e052b63f1db551/kotlin-stdlib-2.0.21.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:recyclerview-1.3.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/402b5dfc4972c1df4d6c73edcc40f2ab/transformed/recyclerview-1.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-appcheck-interop-17.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/9718ce291ec7cbe467f2228f73436c8a/transformed/jetified-firebase-appcheck-interop-17.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-accompanist-permissions-0.36.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/889aea1ac30a5070d68d3a2b4bb73712/transformed/jetified-accompanist-permissions-0.36.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-accompanist-systemuicontroller-0.36.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/11ed7b20de083bc53e23a38b52032896/transformed/jetified-accompanist-systemuicontroller-0.36.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-coil-base-2.7.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/48375136b48abff1c789a853259c9374/transformed/jetified-coil-base-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-graphics-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/a087caabfe30b4ac87bfaf7dc52b345b/transformed/jetified-ui-graphics-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:material-1.4.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/9647a45048eb49ee06b046690bc121bd/transformed/material-1.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.dagger:dagger:2.52",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.dagger/dagger/2.52/c385ea51a9873b238d183faa22d54c00d65195ac/dagger-2.52.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "jakarta.inject:jakarta.inject-api:2.0.1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/jakarta.inject/jakarta.inject-api/2.0.1/4c28afe1991a941d7702fe1362c365f0a8641d1e/jakarta.inject-api-2.0.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-core-common-2.0.3:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/5922002cffb09a30c36b66b2cff5d1df/transformed/jetified-core-common-2.0.3/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-components-18.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/6c6a8c1b1f67199238362c4bd12fa661/transformed/jetified-firebase-components-18.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-profileinstaller-1.3.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b78a2d47f9f919e30edd2344b1b287d8/transformed/jetified-profileinstaller-1.3.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:cardview-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b95a1f6d1813974dea89bf1e89d7f83b/transformed/cardview-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-foundation-layout-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1a717a2371d9af0e317b45ef2a8a0ac9/transformed/jetified-foundation-layout-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:room-runtime-2.6.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/e2cce2c4a6f94e057132ef8b1657c9f8/transformed/room-runtime-2.6.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.code.findbugs:jsr305:3.0.2",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.cloudinary:cloudinary-core:1.38.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.cloudinary/cloudinary-core/1.38.0/e45065628de89a7ee83c2ef569f3e687ca59afe5/cloudinary-core-1.38.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-hilt-navigation-compose-1.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d64cd3d6cb721d5f23bb8b5e2a7d845c/transformed/jetified-hilt-navigation-compose-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-memory-type-ashmem-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/6002ddb38dbd36bfca85f4934cabb8ca/transformed/jetified-memory-type-ashmem-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-auth-ktx-23.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8a567bc21a8f2213044a55c6687568e6/transformed/jetified-firebase-auth-ktx-23.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.concurrent:concurrent-futures:1.1.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures/1.1.0/50b7fb98350d5f42a4e49704b03278542293ba48/concurrent-futures-1.1.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-tooling-data-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/bfd550fc5f18b1cd3f59ac03d17408e2/transformed/jetified-ui-tooling-data-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.arch.core:core-common:2.2.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.2.0/5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3/core-common-2.2.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:appcompat-1.6.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/03722982ee1fe84bdd07f191cfc066cd/transformed/appcompat-1.6.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.collection:collection-jvm:1.4.4",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-jvm/1.4.4/da13a7e557c430276b8cb490420effebc1398c0d/collection-jvm-1.4.4.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:work-runtime-ktx-2.10.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/7187fc0ef1cd79680e745c62378b430f/transformed/work-runtime-ktx-2.10.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.concurrent:concurrent-futures-ktx:1.1.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.concurrent/concurrent-futures-ktx/1.1.0/b4c245baf36d1a9e7defaf3be84f7a2ad4e1c797/concurrent-futures-ktx-1.1.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:navigation-common-2.8.5:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/cfa74aee8e0be80127d2e5502ff5c41b/transformed/navigation-common-2.8.5/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.squareup.okhttp3:okhttp:4.12.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.squareup.okhttp3/okhttp/4.12.0/2f4525d4a200e97e1b87449c2cd9bd2e25b7e8cd/okhttp-4.12.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.9.0/9beade4c1c1569e4f36cbd2c37e02e3e41502601/kotlinx-coroutines-core-jvm-1.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:customview-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/89aa646d4f9cf5f5b487f25c182928db/transformed/customview-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:vectordrawable-animated-1.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/17ef23274898395bee8597da8b12dea9/transformed/vectordrawable-animated-1.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-coil-video-2.7.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/9e425ebfa3a64b7dddeada1698b7dac0/transformed/jetified-coil-video-2.7.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-extractor-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/a93a0db11c52e8e143b7c988ba70eae7/transformed/jetified-media3-extractor-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-accompanist-drawablepainter-0.32.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/5eb42faea5b0619bad0e828e97f7cb40/transformed/jetified-accompanist-drawablepainter-0.32.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-core-ktx-1.15.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/04de902ef819ef5e09f40b997a24a7a3/transformed/jetified-core-ktx-1.15.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-play-services/1.9.0/9d715295c29dddf8c381565c513fb2d9923f9f41/kotlinx-coroutines-play-services-1.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains:annotations:23.0.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/23.0.0/8cc20c07506ec18e0834947b84a864bfc094484e/annotations-23.0.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.facebook.soloader:annotation:0.10.5",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.facebook.soloader/annotation/0.10.5/dc58463712cb3e5f03d8ee5ac9743b9ced9afa77/annotation-0.10.5.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-common-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b247a941b1ace2cbc562d72deaa0dfb6/transformed/jetified-ui-common-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:fragment-1.5.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/f610617c29b14c2f5556ef4228637599/transformed/fragment-1.5.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:slidingpanelayout-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1f26e9985e83e8816ad9bd705c9c4852/transformed/slidingpanelayout-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-soloader-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/b64d8c2928e2e2df60b208b3f2bb2bce/transformed/jetified-soloader-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-messaging-24.1.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/dd387cca292e511b32d54930f8060f05/transformed/jetified-firebase-messaging-24.1.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib-jdk8/1.9.0/e000bd084353d84c9e888f6fb341dc1f5b79d948/kotlin-stdlib-jdk8-1.9.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-appcompat-resources-1.6.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/87229229ddbc620029148f430336d3c2/transformed/jetified-appcompat-resources-1.6.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-livedata-core-ktx-2.8.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/245b8067e4e56b38c1b771181a09e755/transformed/jetified-lifecycle-livedata-core-ktx-2.8.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.datastore:datastore-preferences-proto:1.1.2",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.datastore/datastore-preferences-proto/1.1.2/6d7430ed8d2b5f2b8675dad8d196ba5dd710921b/datastore-preferences-proto-1.1.2.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:documentfile-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/07c127d1df7df38e44f2981d3e5d8b01/transformed/documentfile-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.firebase:firebase-annotations:16.2.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.firebase/firebase-annotations/16.2.0/ba0806703ca285d03fa9c888b5868f101134a501/firebase-annotations-16.2.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "javax.inject:javax.inject:1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/javax.inject/javax.inject/1/6975da39a7040257bd51d21a231b76c915872d38/javax.inject-1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:navigation-common-ktx-2.8.5:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1b8beb5d71a72968c81f9923f4591cd1/transformed/navigation-common-ktx-2.8.5/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-datatransport-18.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8e0f94be55101ce2f2c503f1f931afd5/transformed/jetified-firebase-datatransport-18.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.room:room-common:2.6.1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.room/room-common/2.6.1/ff1b9580850a9b7eef56554e356628d225785265/room-common-2.6.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-viewmodel-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/0562229ed8ae4515ace605e75210d53b/transformed/jetified-lifecycle-viewmodel-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-fresco-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d576ddeb7dcd5ba8b30db9b9518d05a3/transformed/jetified-fresco-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.lifecycle:lifecycle-common-java8:2.8.7",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common-java8/2.8.7/2ad14aed781c4a73ed4dbb421966d408a0a06686/lifecycle-common-java8-2.8.7.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-startup-runtime-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/42e1cf19ebaeae6dcae2e6cfe4f23960/transformed/jetified-startup-runtime-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.constraintlayout:constraintlayout-solver:2.0.1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.constraintlayout/constraintlayout-solver/2.0.1/30988fe2d77f3fe3bf7551bb8a8b795fad7e7226/constraintlayout-solver-2.0.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:lifecycle-livedata-2.8.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ff888e587d6b8520668099c3f57de633/transformed/lifecycle-livedata-2.8.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:swiperefreshlayout-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/e41190513b98c00897ce78d6cb0fceba/transformed/swiperefreshlayout-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:core-runtime-2.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d1249cae8b6b1e69ade2973fb50a40fe/transformed/core-runtime-2.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:work-runtime-2.10.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d24c502fccf55759895d2937f259db17/transformed/work-runtime-2.10.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.firebase:firebase-encoders:17.0.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.firebase/firebase-encoders/17.0.0/26f52dc549c42575b155f8c720e84059ee600a85/firebase-encoders-17.0.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:exifinterface-1.3.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/cb12e59715da888d4c680d50f3a468d0/transformed/exifinterface-1.3.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.annotation:annotation-jvm:1.8.1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation-jvm/1.8.1/b8a16fe526014b7941c1debaccaf9c5153692dbb/annotation-jvm-1.8.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.resourceinspection:resourceinspection-annotation:1.0.1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.resourceinspection/resourceinspection-annotation/1.0.1/8c21f8ff5d96d5d52c948707f7e4d6ca6773feef/resourceinspection-annotation-1.0.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-text-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/83f2d5f8686e2eda69dc5cf573fcdc96/transformed/jetified-ui-text-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-lifecycle-viewmodel-savedstate-2.8.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/bf51f4bfac9d5b6f8a9b7a7132610528/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-imagepipeline-base-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/2cb2ca4d168de64cb57e6f690b88f5c6/transformed/jetified-imagepipeline-base-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-appcheck-18.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d18148c052570e1e5c9d22ec90121cc3/transformed/jetified-firebase-appcheck-18.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-hilt-work-1.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/4cd99596c607737903e784531978df30/transformed/jetified-hilt-work-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-auth-interop-20.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/2c62e0dc2bed543bc1af593e76806175/transformed/jetified-firebase-auth-interop-20.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-datastore-core-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/c10962ce126cd1ea0b3a1f003c616596/transformed/jetified-datastore-core-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-test-manifest-1.7.6:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/7c38c287f076e80dc870b459bddbb10b/transformed/jetified-ui-test-manifest-1.7.6/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:dynamicanimation-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/4c654dc7aca20d7d6bf94dd916f8bc72/transformed/dynamicanimation-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-drawee-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8375bf19cab0e21e270a83d6c78d3bbf/transformed/jetified-drawee-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-tracing-ktx-1.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d068e110e194561a2f613afc8684a1f3/transformed/jetified-tracing-ktx-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:print-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/bffe37689d5cd2954f79eb811dd1f723/transformed/print-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-transport-runtime-3.1.9:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/01521ef0e3e7e97b6eaea27b8cae86dc/transformed/jetified-transport-runtime-3.1.9/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-animation-core-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/6aa6021e20527d3cdd6c678c91045f10/transformed/jetified-animation-core-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-litr-1.4.16:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/92dec6c068f52b12fd7f6f00901c3661/transformed/jetified-litr-1.4.16/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-ui-geometry-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/cb1e68a37d1b844a225501f61e452fdc/transformed/jetified-ui-geometry-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-material-ripple-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/d72c4446f099de24828660986f1b2a79/transformed/jetified-material-ripple-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.checkerframework:checker-qual:3.37.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.checkerframework/checker-qual/3.37.0/ba74746d38026581c12166e164bb3c15e90cc4ea/checker-qual-3.37.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:loader-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/9a8b0cf0c0f7da04f3aed133e63f795d/transformed/loader-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-soloader-0.10.5:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ae730957583c64c74918b867c66c4ff5/transformed/jetified-soloader-0.10.5/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-annotations-jvm:1.3.72",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-annotations-jvm/1.3.72/7dba6c57de526588d8080317bda0c14cd88c8055/kotlin-annotations-jvm-1.3.72.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-parcelize-runtime/1.9.22/de4a21d6560cadd035c69ba3af3ad1afecc95299/kotlin-parcelize-runtime-1.9.22.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-hilt-navigation-1.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/05fd3744f0c09c5e5967d63030f71cd9/transformed/jetified-hilt-navigation-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-material-icons-core-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/2b4bcb94ba3cb28390ee6353072565f8/transformed/jetified-material-icons-core-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.parse.bolts:bolts-tasks:1.4.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.parse.bolts/bolts-tasks/1.4.0/d85884acf6810a3bbbecb587f239005cbc846dc4/bolts-tasks-1.4.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-navigation-compose-2.8.5:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/4a1efd8a40cd159cd380b5b10d1f9fbd/transformed/jetified-navigation-compose-2.8.5/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-container-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/97b3f94ce2b3eaeef113da88c8caaf9d/transformed/jetified-media3-container-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:lifecycle-livedata-core-2.8.7:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/89d5e42fca995fdf27fa3f3498f048c2/transformed/lifecycle-livedata-core-2.8.7/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.6.3",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-serialization-core-jvm/1.6.3/6b6c17d0312ba7192893adea9d52959941d0119b/kotlinx-serialization-core-jvm-1.6.3.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:transition-1.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/63bb267345867a4e5cef26d949536b50/transformed/transition-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-exoplayer-dash-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/78ee3d491db156974a44c962819a5110/transformed/jetified-media3-exoplayer-dash-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:interpolator-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8a2972611c899a2c88e7f66dfad6d5b6/transformed/interpolator-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-datasource-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ef1237835c25a45251a9062aa976e1e4/transformed/jetified-media3-datasource-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-imagepipeline-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/bab9e84fa2efb4f18c00511f16177f58/transformed/jetified-imagepipeline-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.guava:failureaccess:1.0.1",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.1/1dcf1de382a0bf95a3d8b0849546c88bac1292c9/failureaccess-1.0.1.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-firestore-25.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/66822238116335712bc6390d206fe727/transformed/jetified-firebase-firestore-25.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-customview-poolingcontainer-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/49e9a456de70bdd8f929a7a6d1c9afcd/transformed/jetified-customview-poolingcontainer-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-imagepipeline-native-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/4ae3b79dcf47fb3cfd92b23e0026e153/transformed/jetified-imagepipeline-native-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-database-collection-18.0.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/142e1f2c9a0c6673a4b491b686c445ee/transformed/jetified-firebase-database-collection-18.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-datastore-preferences-release:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/83a7b2f714e98473bb573918a4958d5f/transformed/jetified-datastore-preferences-release/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-protolite-well-known-types-18.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/db3815bd89fe4a75239865c92bced040/transformed/jetified-protolite-well-known-types-18.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-emoji2-1.3.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/f13a93e0e2618356d4889dc59e80fbe2/transformed/jetified-emoji2-1.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "jetified-emoji2-1.3.0:jars:libs:repackaged",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/f13a93e0e2618356d4889dc59e80fbe2/transformed/jetified-emoji2-1.3.0/jars/libs/repackaged.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-installations-interop-17.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/e68d74998c09467c833c0d1c38a5b2d8/transformed/jetified-firebase-installations-interop-17.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-nativeimagetranscoder-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/ba22e7ba80fd55fc763d87ca75228734/transformed/jetified-nativeimagetranscoder-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:drawerlayout-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/215e17b04ac4f9e7089319c3400d909b/transformed/drawerlayout-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-storage-21.0.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/67fbd1c7fa00790cea4f8f5d5f3f6df8/transformed/jetified-firebase-storage-21.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-savedstate-ktx-1.2.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/e201347ebee88800542bf373f9c06709/transformed/jetified-savedstate-ktx-1.2.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-memory-type-java-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/399884035dab0a842e46a96c6c38bc62/transformed/jetified-memory-type-java-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-common-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1fd2e2fcdd07936b539e525775777f29/transformed/jetified-media3-common-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-emoji2-views-helper-1.3.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/db58d17b025410e80d38d111984b5612/transformed/jetified-emoji2-views-helper-1.3.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-play-services-auth-api-phone-18.0.2:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/8cf968b42039dd1baa8f6a7d8fff5287/transformed/jetified-play-services-auth-api-phone-18.0.2/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:cursoradapter-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1d090ba4a50796dd018953a7fe180ce3/transformed/cursoradapter-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-autofill-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/85de934a3e467fddc2db533ab76af72d/transformed/jetified-autofill-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.google.errorprone:error_prone_annotations:2.26.0",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.26.0/c513866fd91bb46587500440a80fa943e95d12d9/error_prone_annotations-2.26.0.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-credentials-play-services-auth-1.2.0-rc01:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/756ca9beed2668ee040cb0762a1a0755/transformed/jetified-credentials-play-services-auth-1.2.0-rc01/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "com.facebook.soloader:nativeloader:0.10.5",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/com.facebook.soloader/nativeloader/0.10.5/492cc5082540e19b29328f2f56c53255cb6e7cc6/nativeloader-0.10.5.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-tracing-1.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/04770c60bf6e5af6ac92d8f549c90bd1/transformed/jetified-tracing-1.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-common-ktx-21.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/cb8bdf8df987d6ac34805f0cf3d328d3/transformed/jetified-firebase-common-ktx-21.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.datastore:datastore-preferences-core-jvm:1.1.2",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.datastore/datastore-preferences-core-jvm/1.1.2/fb991f11389ccf2a5d5d4c99783ff958bc400/datastore-preferences-core-jvm-1.1.2.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-firebase-encoders-json-18.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/4a289defb919418821662a6f5821c06b/transformed/jetified-firebase-encoders-json-18.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "androidx.datastore:datastore-preferences-external-protobuf:1.1.2",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/modules-2/files-2.1/androidx.datastore/datastore-preferences-external-protobuf/1.1.2/ddd0a2d64e3c928359c993d1291e535d5d7fc9a3/datastore-preferences-external-protobuf-1.1.2.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-memory-type-native-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/a61ca256b32143f00dff4dcf0f6370ba/transformed/jetified-memory-type-native-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:constraintlayout-2.0.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/bd9692df277c05f02c8bc8a95150df93/transformed/constraintlayout-2.0.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-middleware-3.2.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/cd0045672c535596cc8f53daa5f28da5/transformed/jetified-middleware-3.2.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-media3-database-1.1.1:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/7ff8defc2d5bd872107e17ab0023dbb4/transformed/jetified-media3-database-1.1.1/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:jetified-play-services-basement-18.4.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/1ded94452acd67ededb354c1cfd376e5/transformed/jetified-play-services-basement-18.4.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:legacy-support-v4-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/85fd1806503bff2ae994d4cfb68d8c85/transformed/legacy-support-v4-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    },
+    {
+      "name": "transformed:legacy-support-core-ui-1.0.0:jars:classes",
+      "type": null,
+      "roots": [
+        {
+          "path": "/home/.gradle/caches/8.10.2/transforms/bee9b34e80f88ca3e8acfebfe5d2e6c5/transformed/legacy-support-core-ui-1.0.0/jars/classes.jar",
+          "type": "CLASSES"
+        }
+      ]
+    }
+  ],
+  "sdks": [],
+  "kotlinSettings": [
+    {
+      "name": "Hadre",
+      "module": "Hadre",
+      "useProjectSettings": false,
+      "sourceRoots": [],
+      "configFileItems": [],
+      "implementedModuleNames": [],
+      "dependsOnModuleNames": [],
+      "additionalVisibleModuleNames": [],
+      "productionOutputPath": null,
+      "testOutputPath": null,
+      "sourceSetNames": [],
+      "isTestModule": false,
+      "externalProjectId": "",
+      "isHmppEnabled": false,
+      "pureKotlinSourceFolders": [],
+      "kind": "default",
+      "compilerArguments": "J{\"pluginClasspaths\":[\"/home/acslab/lsp/kotlin/lib/kotlin-compose-compiler-plugin-embeddable-2.3.0.jar\"]}",
+      "additionalArguments": null,
+      "scriptTemplates": null,
+      "scriptTemplatesClasspath": null,
+      "copyJsLibraryFiles": false,
+      "outputDirectoryForJsLibraryFiles": null,
+      "targetPlatform": null,
+      "externalSystemRunTasks": [],
+      "version": 1,
+      "flushNeeded": false
+    },
+    {
+      "name": "app",
+      "module": "app",
+      "useProjectSettings": false,
+      "sourceRoots": [],
+      "configFileItems": [],
+      "implementedModuleNames": [],
+      "dependsOnModuleNames": [],
+      "additionalVisibleModuleNames": [],
+      "productionOutputPath": null,
+      "testOutputPath": null,
+      "sourceSetNames": [],
+      "isTestModule": false,
+      "externalProjectId": "",
+      "isHmppEnabled": false,
+      "pureKotlinSourceFolders": [],
+      "kind": "default",
+      "compilerArguments": "J{\"pluginClasspaths\":[\"/home/acslab/lsp/kotlin/lib/kotlin-compose-compiler-plugin-embeddable-2.3.0.jar\"]}",
+      "additionalArguments": null,
+      "scriptTemplates": null,
+      "scriptTemplatesClasspath": null,
+      "copyJsLibraryFiles": false,
+      "outputDirectoryForJsLibraryFiles": null,
+      "targetPlatform": null,
+      "externalSystemRunTasks": [],
+      "version": 1,
+      "flushNeeded": false
+    }
+  ]
+}

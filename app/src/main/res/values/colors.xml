@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_base">#FF0D0F1F</color>
+    <color name="surface_elevated">#FF1A1D35</color>
+    <color name="purple_primary">#FF7B5EA7</color>
+    <color name="blue_accent">#FF4B7BE8</color>
+</resources>

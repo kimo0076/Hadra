@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "945614412524",
+    "project_id": "hadra-5ca50",
+    "storage_bucket": "hadra-5ca50.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945614412524:android:626352b4efdd256d9063c9",
+        "android_client_info": {
+          "package_name": "com.whidpdonk.hadra"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "945614412524-eac2120tppbbhb4q19pg2nec8l9jqeeu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFZafMMQqd8cTTA_Ft-udRApsqGCM4WCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "945614412524-eac2120tppbbhb4q19pg2nec8l9jqeeu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945614412524:android:017155e69f4b2fa19063c9",
+        "android_client_info": {
+          "package_name": "com.whidpdonk.hadre"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "945614412524-eac2120tppbbhb4q19pg2nec8l9jqeeu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFZafMMQqd8cTTA_Ft-udRApsqGCM4WCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "945614412524-eac2120tppbbhb4q19pg2nec8l9jqeeu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
